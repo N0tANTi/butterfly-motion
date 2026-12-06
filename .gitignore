@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.mp4
+*.wav
+*.zip
+media/
+test.jpg
+proof.jpg
+.env
+.env.*
+*.pem
+Thumbs.db
+.DS_Store
